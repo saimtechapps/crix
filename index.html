@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CRIX</title>
+  <style>
+    :root {
+      --bg: #07090f;
+      --surface: #0d1424;
+      --surface2: #131d30;
+      --primary: #00d4a8;
+      --accent: #ffb300;
+      --text: #e8eaf0;
+      --text2: #8a9bbf;
+      --border: #1e2d4a;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #0d1e3a 0%, #07090f 60%);
+      border-bottom: 1px solid var(--border);
+      padding: 60px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 320px; height: 320px;
+      background: radial-gradient(circle, rgba(0,212,168,.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(255,179,0,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px; height: 72px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #00d4a8, #00a884);
+      box-shadow: 0 0 30px rgba(0,212,168,.35);
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 36px);
+      font-weight: 800;
+      background: linear-gradient(90deg, #00d4a8, #00f5c8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: var(--text2);
+      font-size: 14px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 4px 14px;
+      background: rgba(0,212,168,.1);
+      border: 1px solid rgba(0,212,168,.25);
+      border-radius: 99px;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* ── Sections ── */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 20px;
+      cursor: pointer;
+      user-select: none;
+      transition: background .2s;
+    }
+    .section-header:hover { background: var(--surface2); }
+    .icon-wrap {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .section-title {
+      flex: 1;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .chevron {
+      color: var(--text2);
+      font-size: 12px;
+      transition: transform .25s;
+    }
+    details[open] .chevron { transform: rotate(180deg); }
+    .section-body {
+      padding: 0 20px 20px;
+      color: var(--text2);
+      font-size: 14px;
+      line-height: 1.75;
+      border-top: 1px solid var(--border);
+    }
+    .section-body p { margin-top: 12px; }
+    .section-body ul {
+      margin-top: 10px;
+      padding-left: 18px;
+    }
+    .section-body ul li { margin-bottom: 6px; }
+    .section-body a { color: var(--primary); text-decoration: none; }
+    .section-body a:hover { text-decoration: underline; }
+    strong { color: var(--text); }
+
+    /* ── Last Updated ── */
+    .meta {
+      text-align: center;
+      color: var(--text2);
+      font-size: 13px;
+      margin-bottom: 32px;
+    }
+
+    /* ── Footer ── */
+    .footer-card {
+      background: linear-gradient(135deg, rgba(0,212,168,.08), rgba(0,212,168,.03));
+      border: 1px solid rgba(0,212,168,.2);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      margin-top: 32px;
+    }
+    .footer-card h3 {
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .footer-card p {
+      color: var(--text2);
+      font-size: 13px;
+    }
+    .footer-card a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="logo">🏏</div>
+  <h1>Privacy Policy</h1>
+  <p>Your privacy matters. Here's exactly what data CRIX collects and why.</p>
+  <span class="badge">CRIX Cricket App</span>
+</div>
+
+<!-- Content -->
+<div class="container">
+  <p class="meta">Last updated: May 2025 &nbsp;·&nbsp; Effective immediately</p>
+
+  <!-- 1 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(0,212,168,.12);">👋</div>
+        <span class="section-title">Introduction</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>Welcome to <strong>CRIX</strong> — the local cricket community platform. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application.</p>
+        <p>By using CRIX, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the app.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 2 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(255,179,0,.12);">📋</div>
+        <span class="section-title">Information We Collect</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p><strong>Account Information:</strong> When you register, we collect your name, email address, and password (stored securely via Firebase Authentication).</p>
+        <p><strong>Player Profile:</strong> Optional information you choose to add — city, country, batting/bowling role, cricket statistics (runs, wickets), avatar preference.</p>
+        <p><strong>Club Information:</strong> Club name, city, description, and member lists if you create or join a club.</p>
+        <p><strong>Match Data:</strong> Match scores, player performance statistics, and team compositions entered during match creation.</p>
+        <p><strong>Chat Messages:</strong> Messages sent within club chat rooms are stored to enable real-time communication.</p>
+        <p><strong>Device Information:</strong> We may collect device token information for push notifications.</p>
+        <p><strong>Usage Data:</strong> Anonymous analytics about how features are used to improve the app.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 3 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(0,212,168,.12);">⚙️</div>
+        <span class="section-title">How We Use Your Information</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>We use the collected information to:</p>
+        <ul>
+          <li>Provide and maintain the CRIX app and its features</li>
+          <li>Display your player profile to other users in the community</li>
+          <li>Enable club creation, membership, and management</li>
+          <li>Facilitate real-time club chat between members</li>
+          <li>Send push notifications about club updates and match events</li>
+          <li>Improve app performance, fix bugs, and develop new features</li>
+          <li>Maintain security and prevent fraudulent activity</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 4 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(99,102,241,.12);">🔗</div>
+        <span class="section-title">Sharing of Information</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>We do <strong>not sell</strong> your personal information to third parties. We may share data in the following limited circumstances:</p>
+        <ul>
+          <li><strong>Within the app:</strong> Your public profile (name, role, city, stats) is visible to all CRIX users to facilitate the cricket community.</li>
+          <li><strong>Firebase (Google):</strong> Our backend infrastructure provider. Data is stored and processed per Google's privacy standards.</li>
+          <li><strong>Legal requirements:</strong> We may disclose data if required by law or to protect rights and safety.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 5 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(255,179,0,.12);">📢</div>
+        <span class="section-title">Advertising (Google AdMob)</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>CRIX uses <strong>Google AdMob</strong> to display advertisements. AdMob may collect and use data to serve personalized ads based on your interests.</p>
+        <p>AdMob may collect:</p>
+        <ul>
+          <li>Advertising ID (GAID / IDFA)</li>
+          <li>IP address and approximate location</li>
+          <li>Device information and app usage patterns</li>
+          <li>Interaction data with displayed ads</li>
+        </ul>
+        <p>You can opt out of personalized ads via your device settings: <strong>Settings → Google → Ads → Opt out of Ads Personalization</strong>.</p>
+        <p>Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 6 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(0,212,168,.12);">🔔</div>
+        <span class="section-title">Push Notifications</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>CRIX uses <strong>Firebase Cloud Messaging (FCM)</strong> to send push notifications about club activities, match updates, and app announcements.</p>
+        <p>Your device token is stored securely and used only to deliver notifications. You can disable notifications at any time through your device's notification settings.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 7 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(99,102,241,.12);">🔒</div>
+        <span class="section-title">Data Security</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>We take the security of your data seriously. Your data is stored on <strong>Google Firebase</strong>, which provides enterprise-grade security including:</p>
+        <ul>
+          <li>Encryption in transit (TLS/SSL)</li>
+          <li>Encryption at rest</li>
+          <li>Firebase Security Rules to control data access</li>
+          <li>Passwords are never stored in plain text (managed by Firebase Auth)</li>
+        </ul>
+        <p>While we strive to protect your data, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 8 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(255,179,0,.12);">👶</div>
+        <span class="section-title">Children's Privacy</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>CRIX is not intended for children under the age of <strong>13</strong>. We do not knowingly collect personal information from children under 13.</p>
+        <p>If you are a parent or guardian and believe your child has provided us with personal information, please contact us so we can delete it.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 9 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(0,212,168,.12);">⚖️</div>
+        <span class="section-title">Your Rights</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>You have the following rights regarding your data:</p>
+        <ul>
+          <li><strong>Access:</strong> View the data associated with your account</li>
+          <li><strong>Edit:</strong> Update your profile information at any time in the app</li>
+          <li><strong>Delete:</strong> Request deletion of your account and associated data by contacting us</li>
+          <li><strong>Portability:</strong> Request a copy of your data</li>
+          <li><strong>Opt-out:</strong> Disable notifications or personalized ads via device settings</li>
+        </ul>
+        <p>To exercise your rights, contact us at the email below.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 10 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(99,102,241,.12);">🔄</div>
+        <span class="section-title">Changes to This Policy</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page.</p>
+        <p>We encourage you to review this policy periodically. Continued use of CRIX after changes are posted constitutes acceptance of the updated policy.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- 11 -->
+  <div class="section">
+    <details>
+      <summary class="section-header">
+        <div class="icon-wrap" style="background:rgba(0,212,168,.12);">📧</div>
+        <span class="section-title">Contact Us</span>
+        <span class="chevron">▼</span>
+      </summary>
+      <div class="section-body">
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+        <p><strong>Email:</strong> <a href="mailto:saimbaba0191@gmail.com">saimbaba0191@gmail.com</a></p>
+        <p>We aim to respond to all inquiries within 48 hours.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Footer card -->
+  <div class="footer-card">
+    <h3>🏏 Your Privacy Matters</h3>
+    <p>CRIX is built for the cricket community. We only collect what's necessary to make the app work for you. Questions? Reach us at <a href="mailto:saimbaba0191@gmail.com">saimbaba0191@gmail.com</a></p>
+  </div>
+</div>
+
+</body>
+</html>
